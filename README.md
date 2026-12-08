@@ -1,7 +1,5 @@
 ### Hey, I'm Emmanuel 👋
 
-I make useful things, and I stay with them long enough to make them good.
-
 For the past five years I've been shipping software that takes real payments, serves real users, and keeps running after launch. Not demos. Not prototypes nobody opened again. The e-commerce store I rebuilt for a client has moved **₦135M+** through its checkout and put me on a one-year maintenance contract. The accountability app I built was documented and handed off to a private company, which now runs it for **47 staff**. The multi-tenant SaaS I built solo ran for two years and reached **480+ creators** before the commissioning client absorbed it into their product.
 
 I tend to notice when something is broken and sit with it until it isn't. That's the thread through everything I've built: a lead engine that cut research from four hours per prospect to twenty-five minutes, a Telegram signal service running across eight communities, a dashboard that compressed a two-hour weekly review into fifteen minutes. The tools are different. The habit is the same.
